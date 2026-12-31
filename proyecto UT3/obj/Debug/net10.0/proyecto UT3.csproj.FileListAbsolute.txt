@@ -1,0 +1,14 @@
+C:\Users\Administrator\Desktop\proyecto UT3\bin\Debug\net10.0\proyecto UT3.exe
+C:\Users\Administrator\Desktop\proyecto UT3\bin\Debug\net10.0\proyecto UT3.deps.json
+C:\Users\Administrator\Desktop\proyecto UT3\bin\Debug\net10.0\proyecto UT3.runtimeconfig.json
+C:\Users\Administrator\Desktop\proyecto UT3\bin\Debug\net10.0\proyecto UT3.dll
+C:\Users\Administrator\Desktop\proyecto UT3\bin\Debug\net10.0\proyecto UT3.pdb
+C:\Users\Administrator\Desktop\proyecto UT3\obj\Debug\net10.0\proyecto UT3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Desktop\proyecto UT3\obj\Debug\net10.0\proyecto UT3.AssemblyInfoInputs.cache
+C:\Users\Administrator\Desktop\proyecto UT3\obj\Debug\net10.0\proyecto UT3.AssemblyInfo.cs
+C:\Users\Administrator\Desktop\proyecto UT3\obj\Debug\net10.0\proyecto UT3.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\proyecto UT3\obj\Debug\net10.0\proyecto UT3.dll
+C:\Users\Administrator\Desktop\proyecto UT3\obj\Debug\net10.0\refint\proyecto UT3.dll
+C:\Users\Administrator\Desktop\proyecto UT3\obj\Debug\net10.0\proyecto UT3.pdb
+C:\Users\Administrator\Desktop\proyecto UT3\obj\Debug\net10.0\proyecto UT3.genruntimeconfig.cache
+C:\Users\Administrator\Desktop\proyecto UT3\obj\Debug\net10.0\ref\proyecto UT3.dll
